@@ -18,12 +18,36 @@ Low Poly Racing - Making Of - Ep 1 - Unity & Blender
 https://www.youtube.com/watch?v=ODVV3eUE5zM
 
 _
+Make an Endless Runner in Unity 2020 / 2021 - part 1 of 2
+https://www.youtube.com/watch?v=N8QMuFPK4v0
+
+_
+I Mastered LOW-POLY Buildings in Blender and You Can Too!
+https://www.youtube.com/watch?v=lKeJ1s7BrKw
+
+_
+Create Blender Mesh Colliders for modular dungeons in Unity
+https://www.youtube.com/watch?v=WYYOtioYFcc
+
+_
+Blender Driving Animation Tutorial | Polygon Runway
+https://www.youtube.com/watch?v=FSc9VJN1qR0&t=19s
+
+_
+Blender 3.1 Laser Loop Animation Tutorial | Polygon Runway
+https://www.youtube.com/watch?v=59clcmykZQs
+
+_
 Part 4: Stylized Animated Forest Meadow (Blender Tutorial Series)
 https://www.youtube.com/watch?v=-1CfPLNo-j4&list=PLsGl9GczcgBtwTWNxpSnIvbGHiMrqVK_q&index=4
 
 _
 Blender - Low Poly Terrain Tutorial
 https://www.youtube.com/watch?v=xeAES3sc3ck
+
+_
+Low Poly Helicopter Build: Easy Blender 3D Modeling Tutorial
+https://www.youtube.com/watch?v=QJcS5qRsEJI
 
 _
 Video game character creation process in Blender
@@ -132,4 +156,6 @@ Blender Stylized Trees Tutorial
 https://www.youtube.com/watch?v=jNDYp8aqiyw
 
 
-
+_
+How to Make Stylized Trees & Assets [NEWEST METHOD] [ULTIMATE Tutorial] {Roblox Studio}
+https://www.youtube.com/watch?v=0_lkryX-CgM&t=263s
