@@ -1,7 +1,85 @@
+====================================
+GOOD TO SEE
+====================================
+_
+New to Blender? Start by Building a House! (HOUSING)
+https://www.youtube.com/watch?v=Bik3Xz88yW4
+
+_
+How to make 3d floor plan in Blender | beginners guide (Part 1) (HOUSING)
+https://www.youtube.com/watch?v=4TCTAuv15Gs
+
+_
+Low Poly Coffee Shop in Blender | Complete Beginner Tutorial (HOUSING)
+https://www.youtube.com/watch?v=hblXfMrPt14
+
+_
+25 New Blender Addons Are You Missed
+https://www.youtube.com/watch?v=2SvKnUkhcEI
+
+
+
+====================================
+BLENDER BEST PRACTICES
+====================================
+_
+34 Blender Tips in 12 Minutes!
+https://www.youtube.com/watch?v=VmdffYdVm88
+
+
+====================================
+MAP
+====================================
+_
+How To Make a Fisch Style Map In Roblox Studio
+https://www.youtube.com/watch?v=wSzIE4NCiSE
+
+_
+Creating Quick Animation In Blender 4.0
+https://www.youtube.com/watch?v=azWDVUNYHFk
+
+_
+Map Generator in Geometry Nodes | Blender 4.2 | Yesway
+https://www.youtube.com/watch?v=DW16zRG0cn0
+
+
+====================================
+CAR RACE TRACK - MAP
+====================================
+_
+Make Seamless Looping Race Tracks with Array & Curve Modifiers in Blender
+https://www.youtube.com/watch?v=wGCqkBnOJyo
+
+_
+Almighty Games Quick Tips - Modular Bendy Road with Bridge Tool
+https://www.youtube.com/watch?v=vKwHwPmIJDI
+
+_
+How to Model a Road or Highway ALONG A PATH in Blender!
+https://www.youtube.com/watch?v=RmLtV6E2TsI
+
+_
+Make race track and curb in Blender
+https://www.youtube.com/watch?v=1I9UtB1YJAs
+
+
+
+====================================
+TANK TRACK
+====================================
+_
+Get Better at Geometry Nodes 5.2 (Procedural Tank Tracks, beginner friednly, i think)
+https://www.youtube.com/watch?v=xrr45umNzaU
+
+
+
+====================================
+GENERAL
+====================================
 _
 Export 3D models to Unity | Blender FBX settings
 https://www.youtube.com/watch?v=dQWHU8yDpAo
-
+ 
 _
 How to Create a Low Poly Island in Blender | Blender Tutorial (Completed)
 https://www.youtube.com/watch?v=vUtGEoFu8y0
